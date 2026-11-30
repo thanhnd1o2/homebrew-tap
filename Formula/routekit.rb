@@ -12,6 +12,6 @@ class Routekit < Formula
   end
 
   test do
-    assert_match "Usage:", shell_output("#{bin}/routekit unknown-command", 2)
+    assert_match "Usage:", shell_output("#{bin}/routekit unknown-command 2>&1", 2)
   end
 end
