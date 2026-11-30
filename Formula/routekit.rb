@@ -8,9 +8,7 @@ class Routekit < Formula
   depends_on "go" => :build
 
   def install
-    cd "routekit-0.1.1" do
-      system "go", "build", *std_go_args(ldflags: "-s -w"), "./cmd/routekit"
-    end
+    system "go", "build", *std_go_args(ldflags: "-s -w"), "./cmd/routekit"
   end
 
   test do
