@@ -1,8 +1,8 @@
 class Routekit < Formula
   desc "Route internal DNS suffixes and backend networks through a macOS network service"
   homepage "https://github.com/thanhnd1o2/routekit"
-  url "https://github.com/thanhnd1o2/routekit/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "bf277e9a40eb1743021a54fb52f9aad19259084206ad39999a645b9301a8162f"
+  url "https://github.com/thanhnd1o2/routekit/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "812b01cfd27c5a3710c0b1a54566aa0b761a040d9d49be98c735f43d8428038d"
   license "MIT"
 
   depends_on "go" => :build
